@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Situs Belanja - Maroon Style Nazwa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #f8f3f4;
+    }
+    .navbar, .footer {
+      background-color: #4b000b;
+    }
+    .navbar-brand, .nav-link, .footer-text {
+      color: #fff !important;
+    }
+    .product-card img {
+      border-radius: 10px;
+    }
+    .btn-maroon {
+      background-color: #800020;
+      color: white;
+    }
+    .btn-maroon:hover {
+      background-color: #5a0017;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Maroon Shop Nazwa</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="#promo">Promo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="text-center py-5" style="background-color:#800020; color:white;">
+  <h1 class="fw-bold">Selamat Datang di Maroon Shop Nazwa</h1>
+  <p class="mt-3">Belanja mudah, cepat, dan terpercaya dengan produk yang elegan.</p>
+  <button class="btn btn-light px-4 py-2 fw-bold">Belanja Sekarang</button>
+</section>
+
+<!-- Produk -->
+<section id="produk" class="container py-5">
+  <h2 class="fw-bold mb-4 text-center" style="color:#800020;">Produk Unggulan</h2>
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card product-card shadow-sm p-2">
+        <img src="merah.jpg" alt="Produk 1" />
+        <div class="card-body">
+          <h5 class="fw-bold">HEELS burgundy</h5>
+          <p>RP.87.000</p>
+          <button class="btn btn-maroon w-100">Beli Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card product-card shadow-sm p-2">
+        <img src="jeans merah.jpg" alt="Produk 2" />
+        <div class="card-body">
+          <h5 class="fw-bold"> jeans MERAH MAROON</h5>
+          <p>RP.105.000</p>
+          <button class="btn btn-maroon w-100">Beli Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card product-card shadow-sm p-2">
+        <img src="ts merah.avif" alt="Produk 3" />
+        <div class="card-body">
+          <h5 class="fw-bold">TASSE TAS SELEMPANG</h5>
+          <p>RP.95.000</p>
+          <button class="btn btn-maroon w-100">Beli Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Promo -->
+<section id="promo" class="container py-5">
+  <div class="p-5 text-center text-white rounded-3" style="background-color:#5a0017;">
+    <h2 class="fw-bold">Promo Spesial Bulan Ini</h2>
+    <p class="mt-3">Diskon hingga 50% untuk produk tertentu. Buruan sebelum kehabisan!</p>
+    <button class="btn btn-light fw-bold px-4 py-2">Lihat Promo</button>
+  </div>
+</section>
+
+<!-- Kontak -->
+<section id="kontak" class="container py-5">
+  <h2 class="fw-bold mb-4 text-center" style="color:#800020;">Hubungi Kami</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <form class="shadow-sm p-4 rounded" style="background:white;">
+        <div class="mb-3">
+          <label class="form-label">Nama</label>
+          <input type="text" class="form-control" placeholder="Masukkan nama" />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="Masukkan email" />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Pesan</label>
+          <textarea class="form-control" rows="4" placeholder="Tulis pesan..."></textarea>
+        </div>
+        <button class="btn btn-maroon w-100">Kirim</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer text-center p-3 mt-5">
+  <p class="footer-text mb-0">© Maroon Shop Nazwa | Semua merek dagang,hak cipta,dan merek lainnya adalah properti dari pemilik masing-masing.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
